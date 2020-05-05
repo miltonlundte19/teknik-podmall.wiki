@@ -1,0 +1,1 @@
+gjorde dokumentaioner för dom föregåande dagarna och fortsate att göra klart kursen
